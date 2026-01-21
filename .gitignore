@@ -1,2 +1,6 @@
 ratings.csv
 tags.csv
+@"
+.ipynb_checkpoints/
+*.csv
+"@ | Out-File -Encoding utf8 .gitignore
