@@ -4,3 +4,7 @@ tags.csv
 .ipynb_checkpoints/
 *.csv
 "@ | Out-File -Encoding utf8 .gitignore
+
+data.csv
+
+*.csv
